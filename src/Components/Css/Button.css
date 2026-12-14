@@ -1,0 +1,14 @@
+.btn {
+  width: max-content;
+  padding: 10px 25px 12px;
+  height: max-content;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #d81f27;
+  transition: 300ms ease-in-out;
+
+  &:hover {
+    background-color: #d81f27;
+    color: white;
+  }
+}

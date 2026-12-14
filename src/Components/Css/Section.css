@@ -1,0 +1,33 @@
+.section_wrapper {
+  width: 100%;
+  height: max-content;
+  display: flex;
+  justify-content: center;
+
+  .Section_headeer_text {
+    width: 80%;
+    height: 35vh;
+    display: flex;
+    flex-direction: column;
+    /* background-color: paleturquoise; */
+    font-family: Arial, Helvetica, sans-serif;
+
+    h2 {
+      width: 100%;
+      height: 50%;
+      letter-spacing: 2px;
+      font-weight: 500;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+
+.brands_holder {
+  height: 50%;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-around;
+}

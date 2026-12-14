@@ -1,0 +1,43 @@
+.best_sale_card_wrapper {
+  width: 18%;
+  height: 60vh;
+  /* background-color: rgb(171, 99, 99); */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.image_holder {
+  width: 100%;
+  height: 40%;
+  background-color: gray;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* .holder {
+    width:max-content;
+    
+    position: absolute;
+    left: 70%;
+  } */
+}
+
+.info_details {
+  width: 100%;
+  height: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  .btn_holder {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+  }
+}

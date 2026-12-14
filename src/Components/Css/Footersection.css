@@ -1,0 +1,115 @@
+.footer_wrapper {
+  width: 100%;
+  height: max-content;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+}
+
+.main_footer_holder {
+  width: 80%;
+  height: max-content;
+  /* background-color: goldenrod; */
+  display: flex;
+  flex-direction: column;
+}
+
+.holder {
+  width: 100%;
+  height: 50vh;
+  background: white;
+  display: flex;
+}
+
+.site_details {
+  width: 50%;
+  height: 100%;
+  display: flex;
+
+  align-items: center;
+}
+
+.Details {
+  display: flex;
+  gap: 15px;
+  flex-direction: column;
+
+  .logo img {
+    width: 200px;
+    height: 200%;
+  }
+
+  p {
+    color: #989b9f;
+    width: 75%;
+    line-height: 22px;
+  }
+}
+
+.Drtails_two {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form_area_container {
+  width: 72%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 15px;
+  background-color: #f6f6f6;
+  padding: 30px;
+  border: 1px solid #d0cece;
+}
+
+h1 {
+  letter-spacing: 1px;
+  font-size: 19px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+  color: #989b9f;
+  font-size: 15px;
+}
+
+.Email_section {
+  width: 100%;
+  height: 50px;
+  border-radius: 50px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+  align-items: center;
+  padding: 5px;
+  border: 1px solid #a9a7a7;
+
+  input {
+    width: 80%;
+    outline: none;
+    border: none;
+  }
+
+  .btn_arrow {
+    width: 11%;
+    height: 100%;
+    background-color: #d81f27;
+    color: white;
+    border-radius: 100%;
+    display: flex;
+    border: none;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer_text_main {
+    width: 100%;
+    height: 60vh;
+    background-color: #d81f27;
+  }
+}

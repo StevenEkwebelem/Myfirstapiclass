@@ -1,0 +1,36 @@
+.contact_guide_wrapper {
+  width: 25%;
+  height: 30vh;
+  /* background: rgb(206, 203, 203); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  gap: 20px;
+  align-items: center;
+}
+
+.icon_holder {
+  font-size: 30px;
+  color: #d81f27;
+}
+
+.texts {
+  line-height: 25px;
+  font-family: sans-serif;
+
+  h4 {
+    font-size: 14px;
+    color: #d81f27;
+  }
+
+  h5 {
+    font-size: 17px;
+  }
+
+  p {
+    font-weight: 500;
+    font-size: 14px;
+    color: #8b9297;
+  }
+}
